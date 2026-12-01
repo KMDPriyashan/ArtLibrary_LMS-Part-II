@@ -1,5 +1,6 @@
 package Controller.Books.ReturnBooks;
 
+import Service.impl.returnBookServiceimpl;
 import Service.returnBookService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
@@ -10,7 +11,7 @@ import scene.SceneManager;
 
 public class returnBooksPageController {
 
-    returnBookService returnBookService = new returnBookService();
+    returnBookService returnBookService = new returnBookServiceimpl();
 
     public TextField txtfineAmount;
     public Button btnConformReturnBook;

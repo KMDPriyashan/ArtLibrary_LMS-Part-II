@@ -1,7 +1,7 @@
 package Controller.History;
 
 import Model.issueBookDTO;
-import Service.historyService;
+import Service.impl.historyServiceimpl;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -15,6 +15,7 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 public class historyPageController implements Initializable {
+
     public TableColumn clmissueID;
     public TableColumn clmBorrowMemebr;
     public TableColumn clmBorrowBook;
@@ -63,7 +64,7 @@ public class historyPageController implements Initializable {
 
         issueBookTable.setItems(issueBooks);
 
-        new historyService().getIssueBookDetails(issueBooks);
+        new historyServiceimpl().getIssueBookDetails(issueBooks);
 
 //        new historyController().loadIssueBookDetails(issueBooks);
     }

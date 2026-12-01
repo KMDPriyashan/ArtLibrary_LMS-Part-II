@@ -1,19 +1,11 @@
-package Controller.Books;
+package Repository;
 
 import Model.BookDTO;
 import Model.Entity.BookEntity;
-import db.DBConnection;
 import db.HibernateUtil;
-import org.hibernate.Session;
 import scene.SceneManager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
-
-public class addBookController {
-
-//    Connection connection = DBConnection.getInstance().getConnection();
+public class addBookRepository {
 
     public void databaseSaveBookDetails(BookDTO book) {
 

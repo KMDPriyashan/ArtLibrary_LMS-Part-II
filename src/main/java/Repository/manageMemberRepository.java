@@ -1,4 +1,4 @@
-package Controller.Member.ManageMember;
+package Repository;
 
 import Model.MemberDTO;
 import db.DBConnection;
@@ -11,7 +11,7 @@ import java.sql.SQLException;
 
 import static Controller.Member.ManageMember.manageMemberPageController.MemberList;
 
-public class manageMemberController {
+public class manageMemberRepository {
 
     Connection connection = DBConnection.getInstance().getConnection();
 
@@ -24,7 +24,7 @@ public class manageMemberController {
             ResultSet resultSet = preparedStatement.executeQuery();
 
             MemberList.clear();
-            
+
             while (resultSet.next()){
                 String memberID = resultSet.getString("member_id");
                 String memberName = resultSet.getString("full_name");
@@ -36,10 +36,9 @@ public class manageMemberController {
 
                 MemberList.add(member);
             }
-            
+
         } catch (SQLException e) {
             throw new RuntimeException(e);
         }
     }
-
 }

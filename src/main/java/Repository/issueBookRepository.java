@@ -1,18 +1,13 @@
-package Controller.Books.IssueBook;
+package Repository;
 
 import Model.Entity.issuBookEntity;
 import Model.issueBookDTO;
-import db.DBConnection;
 import db.HibernateUtil;
 import scene.SceneManager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
+public class issueBookRepository {
 
-public class issueBookController {
 
-//    Connection connection = DBConnection.getInstance().getConnection();
 
     public void databaseSaveIssueBookDetails (issueBookDTO issuebook){
 

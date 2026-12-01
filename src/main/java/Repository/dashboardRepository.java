@@ -1,4 +1,4 @@
-package Controller.Dashboard;
+package Repository;
 
 import Model.MemberDTO;
 import db.DBConnection;
@@ -9,10 +9,10 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
-
 import static Controller.Dashboard.dashboardPageController.MemberList;
 
-public class dashboardController {
+public class dashboardRepository {
+
     Connection connection = DBConnection.getInstance().getConnection();
 
     public int changeDashboardBookCounts() {

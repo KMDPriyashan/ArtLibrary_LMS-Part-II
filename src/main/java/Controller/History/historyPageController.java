@@ -1,6 +1,7 @@
 package Controller.History;
 
 import Model.issueBookDTO;
+import Service.historyService;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -62,7 +63,7 @@ public class historyPageController implements Initializable {
 
         issueBookTable.setItems(issueBooks);
 
-        new historyController().loadIssueBookDetails(issueBooks);
+        new historyService().getIssueBookDetails(issueBooks);
 
 //        new historyController().loadIssueBookDetails(issueBooks);
     }

@@ -1,4 +1,4 @@
-package Controller.History;
+package Repository;
 
 import Model.issueBookDTO;
 import db.DBConnection;
@@ -8,10 +8,8 @@ import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-//import static Controller.Member.ManageMmber.manageMemberPageController.MemberList;
 
-
-public class historyController {
+public class historyRepository {
 
     Connection connection = DBConnection.getInstance().getConnection();
 
@@ -41,5 +39,4 @@ public class historyController {
             throw new RuntimeException(e);
         }
     }
-
 }

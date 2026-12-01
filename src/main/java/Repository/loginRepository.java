@@ -1,18 +1,13 @@
-package Controller.Login;
+package Repository;
 
 import db.DBConnection;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
-import javafx.stage.Stage;
-import scene.SceneManager;
 
-import java.io.IOException;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
-public class loginController {
+public class loginRepository {
 
     Connection connection = DBConnection.getInstance().getConnection();
 
@@ -34,5 +29,4 @@ public class loginController {
         return false;
 
     }
-
 }

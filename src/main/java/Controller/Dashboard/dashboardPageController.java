@@ -2,6 +2,7 @@ package Controller.Dashboard;
 
 import Model.MemberDTO;
 import Service.dashboardService;
+import Service.impl.dashboardServiceimpl;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -18,7 +19,8 @@ import java.util.ResourceBundle;
 
 public class dashboardPageController implements Initializable {
 
-    dashboardService dashboardService = new dashboardService();
+    dashboardService dashboardService = new dashboardServiceimpl();
+
     public Label lblTotalBookIssueCount;
     public Label lblTotalMemberCount;
     public Label lblTotalBooksCount;
@@ -79,7 +81,7 @@ public class dashboardPageController implements Initializable {
 
         MemberTable.setItems(MemberList);
 
-        new dashboardService().getMemberDetails(MemberList);
+        new dashboardServiceimpl().getMemberDetails(MemberList);
 
         int bookCount = dashboardService.bookCountChanges();
         lblTotalBooksCount.setText(String.valueOf(bookCount));

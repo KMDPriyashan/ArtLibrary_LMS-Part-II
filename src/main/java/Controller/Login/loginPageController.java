@@ -1,5 +1,6 @@
 package Controller.Login;
 
+import Service.impl.loginServiceimpl;
 import Service.loginService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
@@ -10,7 +11,7 @@ import java.sql.SQLException;
 
 public class loginPageController {
 
-    loginService loginService = new loginService();
+    loginService loginService = new loginServiceimpl();
 
     public Button btnreset;
     public Button btnlogin;

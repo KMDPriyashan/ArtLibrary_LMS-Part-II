@@ -2,6 +2,7 @@ package Controller.Books;
 
 import Model.BookDTO;
 import Service.addBookService;
+import Service.impl.addBookServiceimpl;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
@@ -24,7 +25,7 @@ public class addBookPageController {
     public Button btnreturnBooks;
     public Button btnHistory;
 
-    addBookService addBookService = new addBookService();
+    addBookService addBookService = new addBookServiceimpl();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -55,6 +56,7 @@ public class addBookPageController {
     }
 
     public void btnAddBookFormClearOnAction(ActionEvent actionEvent) {
+        SceneManager.switchPage("/view/FailedNotification/AddBookFaildNotification.fxml");
     }
 
     public void btnPageAddBookOnAction(ActionEvent actionEvent) {

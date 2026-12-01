@@ -1,19 +1,18 @@
-package Controller.Books.ReturnBooks;
+package Repository;
 
+import Controller.Books.ReturnBooks.returnBooksPageController;
 import db.DBConnection;
-import javafx.scene.control.TextField;
 import scene.SceneManager;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.time.LocalDate;
 
-public class returnBookController {
+public class returnBookRepository {
+
     Connection connection = DBConnection.getInstance().getConnection();
 
-    //get the values using By issueId
     public void loadIssueBookDetailsByID(String issueBookID, returnBooksPageController pageController) {
         String loadIssueBookdata = "SELECT * FROM issueBook WHERE issueID = ?";
 
@@ -63,6 +62,4 @@ public class returnBookController {
             throw new RuntimeException(e);
         }
     }
-
-
 }

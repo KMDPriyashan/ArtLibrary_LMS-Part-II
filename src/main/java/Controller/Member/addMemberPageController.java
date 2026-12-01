@@ -1,6 +1,7 @@
 package Controller.Member;
 
 import Model.MemberDTO;
+import Service.addMemberService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.TextField;
 import scene.SceneManager;
@@ -12,7 +13,7 @@ public class addMemberPageController {
     public TextField txtMemberAddress;
     public TextField txtMemberID;
 
-    addMemberController addMemberController = new addMemberController();
+    addMemberService addMemberService = new addMemberService();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -55,7 +56,7 @@ public class addMemberPageController {
                 txtMemberPhonenumber.getText().trim()
         );
 
-        addMemberController.databaseSaveMemberDetails(member);
+        addMemberService.memebrDetailsSaved(member);
     }
 
     public void btnBackToHomeOnAction(ActionEvent actionEvent) {

@@ -1,6 +1,7 @@
 package Controller.Books;
 
 import Model.BookDTO;
+import Service.addBookService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
@@ -23,7 +24,7 @@ public class addBookPageController {
     public Button btnreturnBooks;
     public Button btnHistory;
 
-    addBookController addBookController = new addBookController();
+    addBookService addBookService = new addBookService();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -70,7 +71,7 @@ public class addBookPageController {
                 qty
         );
 
-        addBookController.databaseSaveBookDetails(book);
+        addBookService.bookDetailSaved(book);
     }
     public void btndashboardOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/dashboard.fxml");

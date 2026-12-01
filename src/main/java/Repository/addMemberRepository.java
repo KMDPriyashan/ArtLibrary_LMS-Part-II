@@ -1,17 +1,11 @@
-package Controller.Member;
+package Repository;
 
 import Model.Entity.MemberEntity;
 import Model.MemberDTO;
-import db.DBConnection;
 import db.HibernateUtil;
 import scene.SceneManager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
-
-public class addMemberController {
-//    Connection connection = DBConnection.getInstance().getConnection();
+public class addMemberRepository {
 
     public void databaseSaveMemberDetails (MemberDTO member){
 

@@ -7,7 +7,7 @@
 <?import javafx.scene.text.Font?>
 
 
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.Notification.FailedNotification.AddIssueBookFailedNotification">
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Service.Notification.FailedNotification.AddIssueBookFailedNotification">
    <children>
       <Button fx:id="btnFailed" layoutX="257.0" layoutY="277.0" mnemonicParsing="false" onAction="#btnFailedOnAction" prefHeight="34.0" prefWidth="126.0" style="-fx-background-color: #f01e2c;" text="Ok" textFill="WHITE" />
       <Label layoutX="193.0" layoutY="177.0" text="Failed Update !">

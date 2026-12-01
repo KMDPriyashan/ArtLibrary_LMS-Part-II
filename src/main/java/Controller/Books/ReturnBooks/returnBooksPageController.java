@@ -1,5 +1,6 @@
 package Controller.Books.ReturnBooks;
 
+import Service.returnBookService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
 import javafx.scene.control.DatePicker;
@@ -9,7 +10,8 @@ import scene.SceneManager;
 
 public class returnBooksPageController {
 
-    returnBookController returnBookController = new returnBookController();
+    returnBookService returnBookService = new returnBookService();
+
     public TextField txtfineAmount;
     public Button btnConformReturnBook;
     public Button btnissueBookSearch;
@@ -54,11 +56,11 @@ public class returnBooksPageController {
     }
 
     public void btnConformReturnBookOnAction(ActionEvent actionEvent) {
-        returnBookController.databaseSaveReturnBooksDetails(txtIssueID.getText(),dataOfReturn.getValue().toString(),txtfineAmount.getText());
+        returnBookService.returnBookSaved(txtIssueID.getText(),dataOfReturn.getValue().toString(),txtfineAmount.getText());
     }
 
     public void btnissueBookSearchOnAction(ActionEvent actionEvent) {
-        returnBookController.loadIssueBookDetailsByID(txtIssueID.getText(),this);
+        returnBookService.getIssueBookDetailsByID(txtIssueID.getText(),this);
     }
 
     public void setBarrowBook(String value) {

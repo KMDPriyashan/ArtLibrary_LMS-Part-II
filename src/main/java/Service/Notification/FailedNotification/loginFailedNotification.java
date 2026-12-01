@@ -1,4 +1,4 @@
-package Controller.Notification.FailedNotification;
+package Service.Notification.FailedNotification;
 
 import javafx.event.ActionEvent;
 import scene.SceneManager;

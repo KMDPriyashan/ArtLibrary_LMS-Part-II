@@ -1,4 +1,4 @@
-package Controller.Notification;
+package Service.Notification;
 
 import javafx.event.ActionEvent;
 import scene.SceneManager;

@@ -63,7 +63,7 @@ public class historyPageController implements Initializable {
 
         issueBookTable.setItems(issueBooks);
 
-        new historyService().loadIssueBookDetails(issueBooks);
+        new historyService().getIssueBookDetails(issueBooks);
 
 //        new historyController().loadIssueBookDetails(issueBooks);
     }

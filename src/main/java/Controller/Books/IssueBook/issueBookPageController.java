@@ -12,7 +12,9 @@ public class issueBookPageController {
 
 
     public Button btnBackToHome;
-    issueBookService issueBookController = new issueBookService();
+
+    issueBookService issueBookService = new issueBookService();
+
     public TextField txtBarrowingID;
     public Button btnIssueBook;
     public DatePicker dateIssueBook;
@@ -59,7 +61,7 @@ public class issueBookPageController {
         );
 
 
-        issueBookController.databaseSaveIssueBookDetails(issueBook);
+        issueBookService.issueBookSaved(issueBook);
     }
 
     public void btnBackToHomeOnAction(ActionEvent actionEvent) {

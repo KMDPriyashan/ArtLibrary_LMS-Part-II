@@ -18,7 +18,7 @@ import java.util.ResourceBundle;
 
 public class dashboardPageController implements Initializable {
 
-    dashboardService dashboardController = new dashboardService();
+    dashboardService dashboardService = new dashboardService();
     public Label lblTotalBookIssueCount;
     public Label lblTotalMemberCount;
     public Label lblTotalBooksCount;
@@ -79,15 +79,15 @@ public class dashboardPageController implements Initializable {
 
         MemberTable.setItems(MemberList);
 
-        new dashboardService().loadMemberDetails(MemberList);
+        new dashboardService().getMemberDetails(MemberList);
 
-        int bookCount = dashboardController.changeDashboardBookCounts();
+        int bookCount = dashboardService.bookCountChanges();
         lblTotalBooksCount.setText(String.valueOf(bookCount));
 
-        int memberCount = dashboardController.changeDashboardMemberCounts();
+        int memberCount = dashboardService.memberCountChanges();
         lblTotalMemberCount.setText(String.valueOf(memberCount));
 
-        int isseBookCount = dashboardController.changeDashboardissueBookCounts();
+        int isseBookCount = dashboardService.issueBookCountChanges();
         lblTotalBookIssueCount.setText(String.valueOf(isseBookCount));
 
     }

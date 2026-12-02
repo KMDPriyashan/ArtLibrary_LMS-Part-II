@@ -1,5 +1,6 @@
 package Service;
 
+import Repository.loginRepository;
 import db.DBConnection;
 
 import java.sql.Connection;
@@ -9,25 +10,13 @@ import java.sql.SQLException;
 
 public class loginService {
 
+    loginRepository loginRepository = new loginRepository();
+
     Connection connection = DBConnection.getInstance().getConnection();
 
-    public Boolean loginCredintialCheck(String username , String password) throws SQLException {
-        String sql = "SELECT * FROM users";
-
-        PreparedStatement preparedStatement = connection.prepareStatement(sql);
-        ResultSet resultSet = preparedStatement.executeQuery();
-
-        while (resultSet.next()){
-            String DBusername = resultSet.getNString("username");
-            String DBpassword = resultSet.getNString("password");
-
-            if (username.equals(DBusername) && password.equals(DBpassword)){
-                return true;
-            }
-        }
-
-        return false;
-
+    public boolean authentication(String username , String password) throws SQLException {
+        Boolean logined = loginRepository.loginCredintialCheck(username, password);
+        return logined;
     }
 
 }

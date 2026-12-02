@@ -1,18 +1,13 @@
-package Controller.Login;
+package Service;
 
 import db.DBConnection;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
-import javafx.stage.Stage;
-import scene.SceneManager;
 
-import java.io.IOException;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 
-public class loginController {
+public class loginService {
 
     Connection connection = DBConnection.getInstance().getConnection();
 

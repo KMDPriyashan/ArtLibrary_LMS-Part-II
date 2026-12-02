@@ -1,4 +1,4 @@
-package Controller.Member.ManageMember;
+package Service;
 
 import Model.MemberDTO;
 import db.DBConnection;
@@ -11,7 +11,7 @@ import java.sql.SQLException;
 
 import static Controller.Member.ManageMember.manageMemberPageController.MemberList;
 
-public class manageMemberController {
+public class manageMemberService {
 
     Connection connection = DBConnection.getInstance().getConnection();
 

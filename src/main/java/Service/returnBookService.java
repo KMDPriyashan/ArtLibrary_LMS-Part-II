@@ -1,16 +1,15 @@
-package Controller.Books.ReturnBooks;
+package Service;
 
+import Controller.Books.ReturnBooks.returnBooksPageController;
 import db.DBConnection;
-import javafx.scene.control.TextField;
 import scene.SceneManager;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
-import java.time.LocalDate;
 
-public class returnBookController {
+public class returnBookService {
     Connection connection = DBConnection.getInstance().getConnection();
 
     //get the values using By issueId

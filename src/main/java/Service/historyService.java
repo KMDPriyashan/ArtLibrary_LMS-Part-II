@@ -1,4 +1,4 @@
-package Controller.History;
+package Service;
 
 import Model.issueBookDTO;
 import db.DBConnection;
@@ -11,7 +11,7 @@ import java.sql.SQLException;
 //import static Controller.Member.ManageMmber.manageMemberPageController.MemberList;
 
 
-public class historyController {
+public class historyService {
 
     Connection connection = DBConnection.getInstance().getConnection();
 

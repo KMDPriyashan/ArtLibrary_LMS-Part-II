@@ -1,16 +1,11 @@
-package Controller.Books.IssueBook;
+package Service;
 
 import Model.Entity.issuBookEntity;
 import Model.issueBookDTO;
-import db.DBConnection;
 import db.HibernateUtil;
 import scene.SceneManager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.SQLException;
-
-public class issueBookController {
+public class issueBookService {
 
 //    Connection connection = DBConnection.getInstance().getConnection();
 

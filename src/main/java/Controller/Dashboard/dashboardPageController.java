@@ -1,6 +1,7 @@
 package Controller.Dashboard;
 
 import Model.MemberDTO;
+import Service.dashboardService;
 import Service.impl.dashboardServiceimpl;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
@@ -18,7 +19,8 @@ import java.util.ResourceBundle;
 
 public class dashboardPageController implements Initializable {
 
-    dashboardServiceimpl dashboardService = new dashboardServiceimpl();
+    dashboardService dashboardService = new dashboardServiceimpl();
+
     public Label lblTotalBookIssueCount;
     public Label lblTotalMemberCount;
     public Label lblTotalBooksCount;

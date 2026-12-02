@@ -2,12 +2,13 @@ package Service.impl;
 
 import Model.MemberDTO;
 import Repository.dashboardRepository;
+import Service.dashboardService;
 import db.DBConnection;
 import javafx.collections.ObservableList;
 
 import java.sql.Connection;
 
-public class dashboardServiceimpl {
+public class dashboardServiceimpl implements dashboardService {
 
     dashboardRepository dashboardRepository = new dashboardRepository();
 

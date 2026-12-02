@@ -64,7 +64,7 @@ public class manageMemberPageController implements Initializable {
 
         MemberTable.setItems(MemberList);
 
-        new manageMemberService().loadMemberDetails(MemberList);
+        new manageMemberService().getMemberDetails(MemberList);
 
     }
 }

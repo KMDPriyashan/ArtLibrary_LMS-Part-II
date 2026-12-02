@@ -2,8 +2,9 @@ package Service.impl;
 
 import Model.issueBookDTO;
 import Repository.issueBookRepository;
+import Service.issueBookService;
 
-public class issueBookServiceimpl {
+public class issueBookServiceimpl implements issueBookService {
 
     issueBookRepository issueBookRepository = new issueBookRepository();
 

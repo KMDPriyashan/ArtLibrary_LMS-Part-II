@@ -1,16 +1,9 @@
-package Service;
+package Service.impl;
 
 import Controller.Books.ReturnBooks.returnBooksPageController;
 import Repository.returnBookRepository;
-import db.DBConnection;
-import scene.SceneManager;
 
-import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
-import java.sql.SQLException;
-
-public class returnBookService {
+public class returnBookServiceimpl {
 
     returnBookRepository returnBookRepository = new returnBookRepository();
 

@@ -1,4 +1,4 @@
-package Service;
+package Service.impl;
 
 import Model.MemberDTO;
 import Repository.dashboardRepository;
@@ -7,7 +7,7 @@ import javafx.collections.ObservableList;
 
 import java.sql.Connection;
 
-public class dashboardService {
+public class dashboardServiceimpl {
 
     dashboardRepository dashboardRepository = new dashboardRepository();
 

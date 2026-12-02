@@ -1,12 +1,9 @@
-package Service;
+package Service.impl;
 
-import Model.Entity.MemberEntity;
 import Model.MemberDTO;
 import Repository.addMemberRepository;
-import db.HibernateUtil;
-import scene.SceneManager;
 
-public class addMemberService {
+public class addMemberServiceimpl {
 
     addMemberRepository addMemberRepository = new addMemberRepository();
 

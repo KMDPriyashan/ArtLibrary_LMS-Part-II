@@ -1,4 +1,4 @@
-package Service;
+package Service.impl;
 
 import Model.issueBookDTO;
 import Repository.historyRepository;
@@ -8,7 +8,7 @@ import javafx.collections.ObservableList;
 import java.sql.Connection;
 
 
-public class historyService {
+public class historyServiceimpl {
 
     historyRepository historyRepository = new historyRepository();
 

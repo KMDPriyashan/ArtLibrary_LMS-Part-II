@@ -1,12 +1,9 @@
-package Service;
+package Service.impl;
 
-import Model.Entity.issuBookEntity;
 import Model.issueBookDTO;
 import Repository.issueBookRepository;
-import db.HibernateUtil;
-import scene.SceneManager;
 
-public class issueBookService {
+public class issueBookServiceimpl {
 
     issueBookRepository issueBookRepository = new issueBookRepository();
 

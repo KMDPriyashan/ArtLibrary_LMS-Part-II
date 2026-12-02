@@ -1,14 +1,12 @@
-package Service;
+package Service.impl;
 
 import Repository.loginRepository;
 import db.DBConnection;
 
 import java.sql.Connection;
-import java.sql.PreparedStatement;
-import java.sql.ResultSet;
 import java.sql.SQLException;
 
-public class loginService {
+public class loginServiceimpl {
 
     loginRepository loginRepository = new loginRepository();
 

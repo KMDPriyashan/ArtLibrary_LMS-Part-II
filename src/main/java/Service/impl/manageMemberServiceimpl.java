@@ -1,4 +1,4 @@
-package Service;
+package Service.impl;
 
 import Model.MemberDTO;
 import Repository.manageMemberRepository;
@@ -7,7 +7,7 @@ import javafx.collections.ObservableList;
 
 import java.sql.Connection;
 
-public class manageMemberService {
+public class manageMemberServiceimpl {
 
     manageMemberRepository memebrRepository = new manageMemberRepository();
 

@@ -10,7 +10,8 @@ import scene.SceneManager;
 
 public class returnBooksPageController {
 
-    returnBookService returnBookController = new returnBookService();
+    returnBookService returnBookService = new returnBookService();
+
     public TextField txtfineAmount;
     public Button btnConformReturnBook;
     public Button btnissueBookSearch;
@@ -55,11 +56,11 @@ public class returnBooksPageController {
     }
 
     public void btnConformReturnBookOnAction(ActionEvent actionEvent) {
-        returnBookController.databaseSaveReturnBooksDetails(txtIssueID.getText(),dataOfReturn.getValue().toString(),txtfineAmount.getText());
+        returnBookService.returnBookSaved(txtIssueID.getText(),dataOfReturn.getValue().toString(),txtfineAmount.getText());
     }
 
     public void btnissueBookSearchOnAction(ActionEvent actionEvent) {
-        returnBookController.loadIssueBookDetailsByID(txtIssueID.getText(),this);
+        returnBookService.getIssueBookDetailsByID(txtIssueID.getText(),this);
     }
 
     public void setBarrowBook(String value) {

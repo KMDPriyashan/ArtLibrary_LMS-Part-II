@@ -1,12 +1,13 @@
 package Service.impl;
 
 import Repository.loginRepository;
+import Service.loginService;
 import db.DBConnection;
 
 import java.sql.Connection;
 import java.sql.SQLException;
 
-public class loginServiceimpl {
+public class loginServiceimpl implements loginService {
 
     loginRepository loginRepository = new loginRepository();
 

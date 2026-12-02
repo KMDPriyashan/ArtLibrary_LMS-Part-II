@@ -24,7 +24,7 @@ public class addBookPageController {
     public Button btnreturnBooks;
     public Button btnHistory;
 
-    addBookService addBookController = new addBookService();
+    addBookService addBookService = new addBookService();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -71,7 +71,7 @@ public class addBookPageController {
                 qty
         );
 
-        addBookController.databaseSaveBookDetails(book);
+        addBookService.bookDetailSaved(book);
     }
     public void btndashboardOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/dashboard.fxml");

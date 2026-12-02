@@ -1,6 +1,7 @@
 package Controller.Member.ManageMember;
 
 import Model.MemberDTO;
+import Service.manageMemberService;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -63,7 +64,7 @@ public class manageMemberPageController implements Initializable {
 
         MemberTable.setItems(MemberList);
 
-        new manageMemberController().loadMemberDetails(MemberList);
+        new manageMemberService().loadMemberDetails(MemberList);
 
     }
 }

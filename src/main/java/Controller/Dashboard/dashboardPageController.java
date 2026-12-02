@@ -1,6 +1,7 @@
 package Controller.Dashboard;
 
 import Model.MemberDTO;
+import Service.dashboardService;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
@@ -17,7 +18,7 @@ import java.util.ResourceBundle;
 
 public class dashboardPageController implements Initializable {
 
-    dashboardController dashboardController = new dashboardController();
+    dashboardService dashboardController = new dashboardService();
     public Label lblTotalBookIssueCount;
     public Label lblTotalMemberCount;
     public Label lblTotalBooksCount;
@@ -37,7 +38,7 @@ public class dashboardPageController implements Initializable {
 
     public TableView MemberTable;
 
-    static ObservableList<MemberDTO> MemberList = FXCollections.observableArrayList();
+    public static ObservableList<MemberDTO> MemberList = FXCollections.observableArrayList();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -78,7 +79,7 @@ public class dashboardPageController implements Initializable {
 
         MemberTable.setItems(MemberList);
 
-        new dashboardController().loadMemberDetails(MemberList);
+        new dashboardService().loadMemberDetails(MemberList);
 
         int bookCount = dashboardController.changeDashboardBookCounts();
         lblTotalBooksCount.setText(String.valueOf(bookCount));

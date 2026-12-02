@@ -1,19 +1,16 @@
 package Controller.Login;
 
+import Service.loginService;
 import javafx.event.ActionEvent;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.TextField;
-import javafx.stage.Stage;
 import scene.SceneManager;
 
-import java.io.IOException;
 import java.sql.SQLException;
 
 public class loginPageController {
 
-    loginController loginController = new loginController();
+    loginService loginController = new loginService();
 
     public Button btnreset;
     public Button btnlogin;

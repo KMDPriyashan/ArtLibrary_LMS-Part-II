@@ -1,6 +1,7 @@
 package Controller.Books.IssueBook;
 
 import Model.issueBookDTO;
+import Service.issueBookService;
 import javafx.event.ActionEvent;
 import javafx.scene.control.Button;
 import javafx.scene.control.DatePicker;
@@ -11,7 +12,7 @@ public class issueBookPageController {
 
 
     public Button btnBackToHome;
-    issueBookController issueBookController = new issueBookController();
+    issueBookService issueBookController = new issueBookService();
     public TextField txtBarrowingID;
     public Button btnIssueBook;
     public DatePicker dateIssueBook;

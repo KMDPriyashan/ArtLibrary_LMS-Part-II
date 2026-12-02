@@ -13,7 +13,7 @@ public class addMemberPageController {
     public TextField txtMemberAddress;
     public TextField txtMemberID;
 
-    addMemberService addMemberController = new addMemberService();
+    addMemberService addMemberService = new addMemberService();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");
@@ -56,7 +56,7 @@ public class addMemberPageController {
                 txtMemberPhonenumber.getText().trim()
         );
 
-        addMemberController.databaseSaveMemberDetails(member);
+        addMemberService.memebrDetailsSaved(member);
     }
 
     public void btnBackToHomeOnAction(ActionEvent actionEvent) {

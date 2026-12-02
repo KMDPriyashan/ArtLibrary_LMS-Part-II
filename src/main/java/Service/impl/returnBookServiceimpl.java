@@ -2,8 +2,9 @@ package Service.impl;
 
 import Controller.Books.ReturnBooks.returnBooksPageController;
 import Repository.returnBookRepository;
+import Service.returnBookService;
 
-public class returnBookServiceimpl {
+public class returnBookServiceimpl implements returnBookService {
 
     returnBookRepository returnBookRepository = new returnBookRepository();
 

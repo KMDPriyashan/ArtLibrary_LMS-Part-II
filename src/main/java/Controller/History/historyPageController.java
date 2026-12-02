@@ -15,6 +15,7 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 public class historyPageController implements Initializable {
+
     public TableColumn clmissueID;
     public TableColumn clmBorrowMemebr;
     public TableColumn clmBorrowBook;

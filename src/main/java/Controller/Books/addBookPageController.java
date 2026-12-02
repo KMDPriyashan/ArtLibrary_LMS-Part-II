@@ -56,6 +56,7 @@ public class addBookPageController {
     }
 
     public void btnAddBookFormClearOnAction(ActionEvent actionEvent) {
+        SceneManager.switchPage("/view/FailedNotification/AddBookFaildNotification.fxml");
     }
 
     public void btnPageAddBookOnAction(ActionEvent actionEvent) {

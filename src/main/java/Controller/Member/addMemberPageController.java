@@ -1,6 +1,7 @@
 package Controller.Member;
 
 import Model.MemberDTO;
+import Service.addMemberService;
 import Service.impl.addMemberServiceimpl;
 import javafx.event.ActionEvent;
 import javafx.scene.control.TextField;
@@ -13,7 +14,7 @@ public class addMemberPageController {
     public TextField txtMemberAddress;
     public TextField txtMemberID;
 
-    addMemberServiceimpl addMemberService = new addMemberServiceimpl();
+    addMemberService addMemberService = new addMemberServiceimpl();
 
     public void btnAddBookOnAction(ActionEvent actionEvent) {
         SceneManager.switchPage("/view/addBook.fxml");

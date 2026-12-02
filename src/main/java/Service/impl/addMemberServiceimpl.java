@@ -2,8 +2,9 @@ package Service.impl;
 
 import Model.MemberDTO;
 import Repository.addMemberRepository;
+import Service.addMemberService;
 
-public class addMemberServiceimpl {
+public class addMemberServiceimpl implements addMemberService {
 
     addMemberRepository addMemberRepository = new addMemberRepository();
 
